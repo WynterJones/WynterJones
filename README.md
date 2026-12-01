@@ -1,10 +1,10 @@
-## Parallel & Compound
+## Act in Parallel & Compound Effort
 
 ...is the new methodology of 2026. 
 
 Find out more at: https://farmwork.dev
 
-My personal workstation: https://code.wynter.ai
+My personal workstation: https://build.wynter.ai
 
 Learn more about me: https://wynter.ai
 
